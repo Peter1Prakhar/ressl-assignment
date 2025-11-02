@@ -1,0 +1,4 @@
+Hello world, this is a test file.
+We are building an MCP server.
+This line contains a secret keyword: pineapple.
+End of file.
